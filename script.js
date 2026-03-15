@@ -2,7 +2,7 @@ class InesBotSearcher {
     constructor() {
         this.words = [];
         // Using raw.githubusercontent.com for direct file access
-        this.wordListUrl = 'https://raw.githubusercontent.com/inesbotv1/inesbotv1.github.io/refs/heads/main/ineswords';
+        this.wordListUrl = 'https://raw.githubusercontent.com/inesbotv1/inesbotv1.github.io/refs/heads/main/lastletter.txt';
         
         this.initEventListeners();
     }
