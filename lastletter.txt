@@ -25114,16 +25114,9 @@ arvos
 arx
 ary
 arya
-aryan
-aryanise
-aryanised
-aryanises
-aryanising
 aryanism
 aryanization
 aryanize
-aryanized
-aryanizes
 aryans
 aryballi
 aryballoi
@@ -339522,7 +339515,7 @@ regenerator
 regenerators
 regeneratory
 regeneratress
-regeneratoryregneratess
+regeneratoryregeneratess
 regeneratrix
 regenesis
 regensburg
