@@ -173119,6 +173119,7 @@ hcf
 hcl
 hconvert
 hdbk
+hdwe
 hdkf
 hdlc
 hdqrs
@@ -255557,7 +255558,6 @@ nessberry
 nesselrode
 nesselrodes
 nesses
-nessie
 nesslerise
 nesslerised
 nesslerising
@@ -339522,6 +339522,7 @@ regenerator
 regenerators
 regeneratory
 regeneratress
+regeneratoryregneratess
 regeneratrix
 regenesis
 regensburg
@@ -353112,7 +353113,6 @@ russkies
 russkis
 russky
 russniak
-russo
 russolatrous
 russolatry
 russomania
@@ -359063,10 +359063,8 @@ schlagers
 schlauraffenland
 schlegel
 schleichera
-schlemiel
-schlemiels
+schlemiehl
 schlemihl
-schlemihls
 schlenter
 schlep
 schlepp
@@ -369804,9 +369802,7 @@ shizzle
 shizzles
 shkotzim
 shkupetar
-shlemiehls
-shlemiel
-shlemiels
+shlemiehl
 shlemozzle
 shlemozzled
 shlemozzles
@@ -385164,7 +385160,7 @@ spouty
 spoylefull
 spp
 sprachgefuhl
-sprachgefuhls
+sprachgefuhl
 sprachle
 sprack
 sprackish
