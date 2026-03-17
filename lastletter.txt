@@ -203457,7 +203457,6 @@ izzards
 izzat
 izzats
 izzy
-j
 ja
 jaalin
 jaap
@@ -207184,7 +207183,6 @@ jynginae
 jyngine
 jynx
 jynxes
-k
 ka
 kaaba
 kaal
@@ -329025,7 +329023,6 @@ pyxing
 pyxis
 pzazz
 pzazzes
-q
 qabala
 qabalah
 qabalahs
@@ -454200,7 +454197,6 @@ uzbekistan
 uzbeks
 uzi
 uzis
-v
 va
 vaad
 vaadim
@@ -461204,7 +461200,6 @@ vying
 vyingly
 vyings
 vyrnwy
-w
 wa
 waac
 waacs
@@ -470688,7 +470683,6 @@ xystos
 xysts
 xystum
 xystus
-y
 ya
 yaar
 yaars
@@ -472302,7 +472296,6 @@ yvonne
 ywca
 ywis
 ywroke
-z
 za
 zaatar
 zaatars
