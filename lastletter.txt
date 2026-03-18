@@ -157640,7 +157640,6 @@ gconv
 gconvert
 gcse
 gd
-gdayg
 gdinfo
 gds
 ge
@@ -176602,9 +176601,7 @@ herye
 heryed
 heryes
 herying
-herzegovina
 herzegovinian
-herzog
 hes
 heseltine
 heshvan
@@ -176655,7 +176652,6 @@ hesperidium
 hesperidiums
 hesperids
 hesperiid
-hesperiidae
 hesperinon
 hesperinos
 hesperis
@@ -271214,7 +271210,6 @@ okaras
 okas
 okavango
 okay
-okayama
 okayed
 okaying
 okays
@@ -287320,7 +287315,6 @@ panjandra
 panjandrum
 panjandrums
 pank
-pankhurst
 pankin
 panko
 pankos
@@ -472066,7 +472060,6 @@ ypointing
 yponomeuta
 yponomeutid
 yponomeutidae
-ypres
 ypsiliform
 ypsiloid
 ypsilon
@@ -472540,7 +472533,6 @@ zapus
 zaqqum
 zaque
 zar
-zara
 zarabanda
 zaragoza
 zaramo
